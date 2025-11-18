@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Adjustable Shopping List (DOM)</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <section class="panel" id="panel">
+        <div class="header">
+          <h2 class="title">Shopping List</h2>
+
+          <div class="controls" title="Adjust panel height">
+            <label for="heightRange">Height</label>
+            <input
+              id="heightRange"
+              type="range"
+              min="300"
+              max="800"
+              value="420"
+            />
+          </div>
+        </div>
+
+        <!-- input row -->
+        <div class="add-row">
+          <input
+            id="itemInput"
+            type="text"
+            placeholder="Add item and press Enter or click Add"
+            aria-label="Item name"
+          />
+          <button class="btn" id="addBtn">Add</button>
+        </div>
+
+        <!-- list area (scrollable) -->
+        <div class="list-wrap">
+          <ul id="list" aria-live="polite"></ul>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
